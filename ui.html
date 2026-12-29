@@ -400,7 +400,7 @@ svg{stroke-width:1.6;width:1.3em;height:1.3em}
 <div id="workspace">
 <div id="top"><div id="plate"><button id="health" onclick="go(1)">System status<i></i><span id="status">Starting</span></button></div>
 <div id="times"><span id="today"></span><div id="clock"></div></div>
-<div id="tools"><label id="lookup"><span data-icon="search"></span><input placeholder="Search…" id="query" autocomplete="off"><button data-icon="focus" onclick="$('query').focus()" title="Search · Ctrl+K"></button></label>
+<div id="tools"><div id="lookup"><span data-icon="search"></span><input placeholder="Search…" id="query" aria-label="Search dashboard" autocomplete="off"><button type="button" aria-label="Focus dashboard search" data-icon="focus" onclick="$('query').focus()" title="Search · Ctrl+K"></button></div>
 <button data-icon="grid" onclick="go(10)" title="Tools and Skills"></button><button data-icon="bell" onclick="go(12)" title="Notifications"></button><button aria-label="Settings" data-icon="gear" onclick="go(6)" title="Settings"></button>
 <button id="account" onclick="toggleMenu()"><span><b id="username"></b><small>Commander</small></span><span data-icon="user"></span></button></div></div>
 <div id="userMenu" class="card" hidden><button onclick="go(5)">Type a command</button><button onclick="openVoice()">Voice ID</button><button onclick="settings()">Settings</button><button onclick="act('hide')">Minimize to tray</button><button onclick="act('exit')">Exit JARVIS</button></div>
